@@ -1,0 +1,3 @@
+---
+
+[Repository Home](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026) | [Discussions Q&A](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/discussions/categories/q-a) | [Issue Forms](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/issues/new/choose) | [Security Policy](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/blob/main/SECURITY.md) | [Apache-2.0 License](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/blob/main/LICENSE) | [CITATION.cff](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/blob/main/CITATION.cff) | [llms.txt](https://github.com/imsovikde/rbi-regulatory-archive-1991-2026/blob/main/llms.txt) | [Hosted MCP Portal](https://rbi-archive.pages.dev)
